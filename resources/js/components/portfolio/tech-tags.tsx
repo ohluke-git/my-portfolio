@@ -1,15 +1,32 @@
-import { Badge } from '@/components/ui/badge';
+import { cn } from '@/lib/utils';
 
-export default function TechTags({ tags }: { tags: string[] | null }) {
+export default function TechTags({
+    tags,
+    className,
+}: {
+    tags: string[] | null;
+    className?: string;
+}) {
     if (!tags?.length) {
         return null;
     }
 
     return (
-        <ul className="flex flex-wrap gap-1.5" aria-label="Technologies">
-            {tags.map((tag) => (
+        <ul
+            className={cn(
+                'flex flex-wrap gap-x-2 text-sm text-muted-foreground',
+                className,
+            )}
+            aria-label="Technologies"
+        >
+            {tags.map((tag, index) => (
                 <li key={tag}>
-                    <Badge variant="secondary">{tag}</Badge>
+                    {tag}
+                    {index < tags.length - 1 && (
+                        <span aria-hidden className="ml-2">
+                            ·
+                        </span>
+                    )}
                 </li>
             ))}
         </ul>

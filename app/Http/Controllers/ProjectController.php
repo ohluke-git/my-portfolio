@@ -3,19 +3,18 @@
 namespace App\Http\Controllers;
 
 use App\Models\Project;
+use Illuminate\Http\RedirectResponse;
 use Inertia\Inertia;
 use Inertia\Response;
 
 class ProjectController extends Controller
 {
     /**
-     * Show all projects.
+     * The project list now lives on the home page; send old links to its section.
      */
-    public function index(): Response
+    public function index(): RedirectResponse
     {
-        return Inertia::render('portfolio/projects/index', [
-            'projects' => Project::query()->ordered()->get(),
-        ]);
+        return PortfolioController::toSection('projects');
     }
 
     /**

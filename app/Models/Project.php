@@ -16,9 +16,16 @@ use Illuminate\Support\Str;
  * @property string $title
  * @property string $slug
  * @property string $summary
+ * @property string|null $role
+ * @property string|null $status
+ * @property list<string>|null $awards
  * @property string|null $description
  * @property array<int, string>|null $tech_stack
  * @property string|null $image_path
+ * @property list<array{path: string, caption: string|null}>|null $gallery
+ * @property list<array{path: string, caption: string|null}>|null $photos
+ * @property string|null $event_title
+ * @property string|null $event_summary
  * @property string|null $live_url
  * @property string|null $repo_url
  * @property bool $is_featured
@@ -26,8 +33,10 @@ use Illuminate\Support\Str;
  * @property Carbon|null $created_at
  * @property Carbon|null $updated_at
  * @property-read string|null $image_url
+ * @property-read list<array{url: string, caption: string|null}> $gallery_urls
+ * @property-read list<array{url: string, caption: string|null}> $photo_urls
  */
-#[Fillable(['title', 'slug', 'summary', 'description', 'tech_stack', 'image_path', 'live_url', 'repo_url', 'is_featured', 'sort_order'])]
+#[Fillable(['title', 'slug', 'summary', 'role', 'status', 'awards', 'description', 'tech_stack', 'image_path', 'gallery', 'photos', 'event_title', 'event_summary', 'live_url', 'repo_url', 'is_featured', 'sort_order'])]
 class Project extends Model
 {
     /** @use HasFactory<ProjectFactory> */
@@ -38,7 +47,7 @@ class Project extends Model
      *
      * @var list<string>
      */
-    protected $appends = ['image_url'];
+    protected $appends = ['image_url', 'gallery_urls', 'photo_urls'];
 
     /**
      * Get the attributes that should be cast.
@@ -49,6 +58,9 @@ class Project extends Model
     {
         return [
             'tech_stack' => 'array',
+            'gallery' => 'array',
+            'photos' => 'array',
+            'awards' => 'array',
             'is_featured' => 'boolean',
         ];
     }
@@ -76,13 +88,49 @@ class Project extends Model
      */
     public function getImageUrlAttribute(): ?string
     {
-        if (! $this->image_path) {
-            return null;
-        }
+        return $this->image_path ? $this->resolveAssetUrl($this->image_path) : null;
+    }
 
-        return Str::startsWith($this->image_path, ['http://', 'https://'])
-            ? $this->image_path
-            : asset($this->image_path);
+    /**
+     * Get the project's screenshots with public URLs, in display order.
+     *
+     * @return list<array{url: string, caption: string|null}>
+     */
+    public function getGalleryUrlsAttribute(): array
+    {
+        return $this->resolveImages($this->gallery ?? []);
+    }
+
+    /**
+     * Get the project's event photos with public URLs, in display order.
+     *
+     * @return list<array{url: string, caption: string|null}>
+     */
+    public function getPhotoUrlsAttribute(): array
+    {
+        return $this->resolveImages($this->photos ?? []);
+    }
+
+    /**
+     * Give each stored image a public URL, keeping its caption.
+     *
+     * @param  list<array{path: string, caption?: string|null}>  $images
+     * @return list<array{url: string, caption: string|null}>
+     */
+    private function resolveImages(array $images): array
+    {
+        return array_map(fn (array $image): array => [
+            'url' => $this->resolveAssetUrl($image['path']),
+            'caption' => $image['caption'] ?? null,
+        ], $images);
+    }
+
+    /**
+     * Turn a path in public/ into a URL, leaving absolute URLs untouched.
+     */
+    private function resolveAssetUrl(string $path): string
+    {
+        return Str::startsWith($path, ['http://', 'https://']) ? $path : asset($path);
     }
 
     /**

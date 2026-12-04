@@ -1,41 +1,28 @@
-import { Link, usePage } from '@inertiajs/react';
-import { portfolioNavItems } from '@/components/portfolio/nav-items';
+import { usePage } from '@inertiajs/react';
 import SocialLinks from '@/components/portfolio/social-links';
 
 export default function SiteFooter() {
     const { portfolio } = usePage().props;
 
     return (
-        <footer className="border-t border-border/60">
-            <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-10 sm:px-6 md:flex-row md:items-center md:justify-between">
+        <footer className="border-t">
+            <div className="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-12 sm:px-8 md:flex-row md:items-end md:justify-between">
                 <div>
-                    <p className="font-semibold">{portfolio.name}</p>
-                    <p className="text-sm text-muted-foreground">
+                    <p className="font-serif text-3xl leading-tight tracking-tight">
+                        {portfolio.name}
+                    </p>
+                    <p className="mt-2 text-sm text-muted-foreground">
                         {portfolio.role} · {portfolio.location}
                     </p>
                 </div>
-
-                <nav
-                    aria-label="Footer"
-                    className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted-foreground"
-                >
-                    {portfolioNavItems.map((item) => (
-                        <Link
-                            key={item.title}
-                            href={item.href}
-                            className="transition-colors hover:text-foreground"
-                        >
-                            {item.title}
-                        </Link>
-                    ))}
-                </nav>
-
-                <SocialLinks className="-ml-2 md:ml-0" />
+                <SocialLinks className="-ml-3 md:ml-0" />
             </div>
-            <p className="pb-8 text-center text-xs text-muted-foreground">
-                © {new Date().getFullYear()} {portfolio.name}. All rights
-                reserved.
-            </p>
+            <div className="mx-auto flex max-w-6xl flex-col gap-1 border-t px-5 py-5 text-xs text-muted-foreground sm:flex-row sm:justify-between sm:px-8">
+                <p>
+                    © {new Date().getFullYear()} {portfolio.name}
+                </p>
+                <p>This site is built with Laravel, Inertia and React.</p>
+            </div>
         </footer>
     );
 }

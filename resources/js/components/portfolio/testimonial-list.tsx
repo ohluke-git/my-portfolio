@@ -1,4 +1,3 @@
-import { Quote } from 'lucide-react';
 import type { Testimonial } from '@/types';
 
 export default function TestimonialList({
@@ -7,18 +6,17 @@ export default function TestimonialList({
     testimonials: Testimonial[];
 }) {
     return (
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid gap-x-12 gap-y-10 md:grid-cols-2">
             {testimonials.map((testimonial) => (
                 <figure
                     key={testimonial.id}
-                    className="flex flex-col gap-4 rounded-xl border bg-card p-6 shadow-sm"
+                    className="flex flex-col gap-5 border-t pt-6"
                 >
-                    <Quote className="size-6 text-indigo-500" aria-hidden />
-                    <blockquote className="flex-1 text-pretty">
+                    <blockquote className="font-serif text-2xl leading-snug text-pretty">
                         “{testimonial.quote}”
                     </blockquote>
                     <figcaption className="text-sm">
-                        <span className="font-semibold">
+                        <span className="font-medium">
                             {testimonial.author_name}
                         </span>
                         {(testimonial.author_role || testimonial.company) && (

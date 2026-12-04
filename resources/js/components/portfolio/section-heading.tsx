@@ -1,40 +1,43 @@
 import type { ReactNode } from 'react';
 import { cn } from '@/lib/utils';
 
+/**
+ * A section opener: an ink rule and a serif heading that carries its own weight.
+ */
 export default function SectionHeading({
-    eyebrow,
+    id,
     title,
     description,
     className,
     children,
 }: {
-    eyebrow?: string;
+    id?: string;
     title: string;
     description?: string;
     className?: string;
     children?: ReactNode;
 }) {
     return (
-        <div
+        <header
             className={cn(
-                'flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between',
+                'flex flex-col gap-4 border-t border-foreground pt-6 sm:flex-row sm:items-end sm:justify-between',
                 className,
             )}
         >
             <div className="max-w-2xl">
-                {eyebrow && (
-                    <p className="mb-2 text-sm font-semibold tracking-wide text-indigo-600 uppercase dark:text-indigo-400">
-                        {eyebrow}
-                    </p>
-                )}
-                <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
+                <h2
+                    id={id}
+                    className="font-serif text-4xl leading-none tracking-tight text-balance sm:text-5xl"
+                >
                     {title}
                 </h2>
                 {description && (
-                    <p className="mt-3 text-muted-foreground">{description}</p>
+                    <p className="mt-4 text-pretty text-muted-foreground">
+                        {description}
+                    </p>
                 )}
             </div>
             {children}
-        </div>
+        </header>
     );
 }

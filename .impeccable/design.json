@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T13:15:50.862Z",
+  "title": "Design System: Cyrus Client B. Remolano · Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "wall": {
+        "role": "neutral",
+        "displayName": "Whiteboard Wall",
+        "canonical": "oklch(0.965 0.006 245)",
+        "tonalRamp": [
+          "oklch(0.150 0.006 245)",
+          "oklch(0.264 0.006 245)",
+          "oklch(0.379 0.006 245)",
+          "oklch(0.493 0.006 245)",
+          "oklch(0.607 0.006 245)",
+          "oklch(0.721 0.006 245)",
+          "oklch(0.836 0.006 245)",
+          "oklch(0.950 0.006 245)"
+        ]
+      },
+      "board": {
+        "role": "neutral",
+        "displayName": "Board White",
+        "canonical": "oklch(0.995 0.002 245)",
+        "tonalRamp": [
+          "oklch(0.150 0.002 245)",
+          "oklch(0.264 0.002 245)",
+          "oklch(0.379 0.002 245)",
+          "oklch(0.493 0.002 245)",
+          "oklch(0.607 0.002 245)",
+          "oklch(0.721 0.002 245)",
+          "oklch(0.836 0.002 245)",
+          "oklch(0.950 0.002 245)"
+        ]
+      },
+      "wall-frame": {
+        "role": "neutral",
+        "displayName": "Aluminium Frame",
+        "canonical": "oklch(0.84 0.012 245)",
+        "tonalRamp": [
+          "oklch(0.150 0.012 245)",
+          "oklch(0.264 0.012 245)",
+          "oklch(0.379 0.012 245)",
+          "oklch(0.493 0.012 245)",
+          "oklch(0.607 0.012 245)",
+          "oklch(0.721 0.012 245)",
+          "oklch(0.836 0.012 245)",
+          "oklch(0.950 0.012 245)"
+        ]
+      },
+      "marker-ink": {
+        "role": "neutral",
+        "displayName": "Navy Marker Ink",
+        "canonical": "oklch(0.27 0.06 262)",
+        "tonalRamp": [
+          "oklch(0.150 0.06 262)",
+          "oklch(0.264 0.06 262)",
+          "oklch(0.379 0.06 262)",
+          "oklch(0.493 0.06 262)",
+          "oklch(0.607 0.06 262)",
+          "oklch(0.721 0.06 262)",
+          "oklch(0.836 0.06 262)",
+          "oklch(0.950 0.06 262)"
+        ]
+      },
+      "faded-ink": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "oklch(0.47 0.035 258)",
+        "tonalRamp": [
+          "oklch(0.150 0.035 258)",
+          "oklch(0.264 0.035 258)",
+          "oklch(0.379 0.035 258)",
+          "oklch(0.493 0.035 258)",
+          "oklch(0.607 0.035 258)",
+          "oklch(0.721 0.035 258)",
+          "oklch(0.836 0.035 258)",
+          "oklch(0.950 0.035 258)"
+        ]
+      },
+      "wall-line": {
+        "role": "neutral",
+        "displayName": "Wall Line",
+        "canonical": "oklch(0.86 0.014 245)",
+        "tonalRamp": [
+          "oklch(0.150 0.014 245)",
+          "oklch(0.264 0.014 245)",
+          "oklch(0.379 0.014 245)",
+          "oklch(0.493 0.014 245)",
+          "oklch(0.607 0.014 245)",
+          "oklch(0.721 0.014 245)",
+          "oklch(0.836 0.014 245)",
+          "oklch(0.950 0.014 245)"
+        ]
+      },
+      "wall-wash": {
+        "role": "neutral",
+        "displayName": "Wall Wash",
+        "canonical": "oklch(0.935 0.01 245)",
+        "tonalRamp": [
+          "oklch(0.150 0.01 245)",
+          "oklch(0.264 0.01 245)",
+          "oklch(0.379 0.01 245)",
+          "oklch(0.493 0.01 245)",
+          "oklch(0.607 0.01 245)",
+          "oklch(0.721 0.01 245)",
+          "oklch(0.836 0.01 245)",
+          "oklch(0.950 0.01 245)"
+        ]
+      },
+      "signal": {
+        "role": "primary",
+        "displayName": "Marker Blue",
+        "canonical": "oklch(0.55 0.2 262)",
+        "tonalRamp": [
+          "oklch(0.150 0.2 262)",
+          "oklch(0.264 0.2 262)",
+          "oklch(0.379 0.2 262)",
+          "oklch(0.493 0.2 262)",
+          "oklch(0.607 0.2 262)",
+          "oklch(0.721 0.2 262)",
+          "oklch(0.836 0.2 262)",
+          "oklch(0.950 0.2 262)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(0.150 0 0)",
+          "oklch(0.264 0 0)",
+          "oklch(0.379 0 0)",
+          "oklch(0.493 0 0)",
+          "oklch(0.607 0 0)",
+          "oklch(0.721 0 0)",
+          "oklch(0.836 0 0)",
+          "oklch(0.950 0 0)"
+        ]
+      },
+      "note-build": {
+        "role": "secondary",
+        "displayName": "Butter Note",
+        "canonical": "oklch(0.89 0.13 92)",
+        "tonalRamp": [
+          "oklch(0.150 0.13 92)",
+          "oklch(0.264 0.13 92)",
+          "oklch(0.379 0.13 92)",
+          "oklch(0.493 0.13 92)",
+          "oklch(0.607 0.13 92)",
+          "oklch(0.721 0.13 92)",
+          "oklch(0.836 0.13 92)",
+          "oklch(0.950 0.13 92)"
+        ]
+      },
+      "note-manage": {
+        "role": "secondary",
+        "displayName": "Coral Note",
+        "canonical": "oklch(0.8 0.12 32)",
+        "tonalRamp": [
+          "oklch(0.150 0.12 32)",
+          "oklch(0.264 0.12 32)",
+          "oklch(0.379 0.12 32)",
+          "oklch(0.493 0.12 32)",
+          "oklch(0.607 0.12 32)",
+          "oklch(0.721 0.12 32)",
+          "oklch(0.836 0.12 32)",
+          "oklch(0.950 0.12 32)"
+        ]
+      },
+      "note-lead": {
+        "role": "secondary",
+        "displayName": "Mint Note",
+        "canonical": "oklch(0.85 0.1 168)",
+        "tonalRamp": [
+          "oklch(0.150 0.1 168)",
+          "oklch(0.264 0.1 168)",
+          "oklch(0.379 0.1 168)",
+          "oklch(0.493 0.1 168)",
+          "oklch(0.607 0.1 168)",
+          "oklch(0.721 0.1 168)",
+          "oklch(0.836 0.1 168)",
+          "oklch(0.950 0.1 168)"
+        ]
+      },
+      "note-ink": {
+        "role": "neutral",
+        "displayName": "Note Ink",
+        "canonical": "oklch(0.27 0.06 262)",
+        "tonalRamp": [
+          "oklch(0.150 0.06 262)",
+          "oklch(0.264 0.06 262)",
+          "oklch(0.379 0.06 262)",
+          "oklch(0.493 0.06 262)",
+          "oklch(0.607 0.06 262)",
+          "oklch(0.721 0.06 262)",
+          "oklch(0.836 0.06 262)",
+          "oklch(0.950 0.06 262)"
+        ]
+      },
+      "note-link": {
+        "role": "tertiary",
+        "displayName": "Paper Link Blue",
+        "canonical": "oklch(0.5 0.2 262)",
+        "tonalRamp": [
+          "oklch(0.150 0.2 262)",
+          "oklch(0.264 0.2 262)",
+          "oklch(0.379 0.2 262)",
+          "oklch(0.493 0.2 262)",
+          "oklch(0.607 0.2 262)",
+          "oklch(0.721 0.2 262)",
+          "oklch(0.836 0.2 262)",
+          "oklch(0.950 0.2 262)"
+        ]
+      },
+      "wall-night": {
+        "role": "neutral",
+        "displayName": "Wall at Night",
+        "canonical": "oklch(0.2 0.025 262)",
+        "tonalRamp": [
+          "oklch(0.150 0.025 262)",
+          "oklch(0.264 0.025 262)",
+          "oklch(0.379 0.025 262)",
+          "oklch(0.493 0.025 262)",
+          "oklch(0.607 0.025 262)",
+          "oklch(0.721 0.025 262)",
+          "oklch(0.836 0.025 262)",
+          "oklch(0.950 0.025 262)"
+        ]
+      },
+      "board-night": {
+        "role": "neutral",
+        "displayName": "Board at Night",
+        "canonical": "oklch(0.24 0.028 262)",
+        "tonalRamp": [
+          "oklch(0.150 0.028 262)",
+          "oklch(0.264 0.028 262)",
+          "oklch(0.379 0.028 262)",
+          "oklch(0.493 0.028 262)",
+          "oklch(0.607 0.028 262)",
+          "oklch(0.721 0.028 262)",
+          "oklch(0.836 0.028 262)",
+          "oklch(0.950 0.028 262)"
+        ]
+      },
+      "wall-frame-night": {
+        "role": "neutral",
+        "displayName": "Frame at Night",
+        "canonical": "oklch(0.34 0.03 262)",
+        "tonalRamp": [
+          "oklch(0.150 0.03 262)",
+          "oklch(0.264 0.03 262)",
+          "oklch(0.379 0.03 262)",
+          "oklch(0.493 0.03 262)",
+          "oklch(0.607 0.03 262)",
+          "oklch(0.721 0.03 262)",
+          "oklch(0.836 0.03 262)",
+          "oklch(0.950 0.03 262)"
+        ]
+      },
+      "chalk": {
+        "role": "neutral",
+        "displayName": "Chalk",
+        "canonical": "oklch(0.95 0.01 250)",
+        "tonalRamp": [
+          "oklch(0.150 0.01 250)",
+          "oklch(0.264 0.01 250)",
+          "oklch(0.379 0.01 250)",
+          "oklch(0.493 0.01 250)",
+          "oklch(0.607 0.01 250)",
+          "oklch(0.721 0.01 250)",
+          "oklch(0.836 0.01 250)",
+          "oklch(0.950 0.01 250)"
+        ]
+      },
+      "faded-chalk": {
+        "role": "neutral",
+        "displayName": "Faded Chalk",
+        "canonical": "oklch(0.76 0.025 255)",
+        "tonalRamp": [
+          "oklch(0.150 0.025 255)",
+          "oklch(0.264 0.025 255)",
+          "oklch(0.379 0.025 255)",
+          "oklch(0.493 0.025 255)",
+          "oklch(0.607 0.025 255)",
+          "oklch(0.721 0.025 255)",
+          "oklch(0.836 0.025 255)",
+          "oklch(0.950 0.025 255)"
+        ]
+      },
+      "wall-line-night": {
+        "role": "neutral",
+        "displayName": "Wall Line at Night",
+        "canonical": "oklch(0.35 0.03 262)",
+        "tonalRamp": [
+          "oklch(0.150 0.03 262)",
+          "oklch(0.264 0.03 262)",
+          "oklch(0.379 0.03 262)",
+          "oklch(0.493 0.03 262)",
+          "oklch(0.607 0.03 262)",
+          "oklch(0.721 0.03 262)",
+          "oklch(0.836 0.03 262)",
+          "oklch(0.950 0.03 262)"
+        ]
+      },
+      "signal-night": {
+        "role": "primary",
+        "displayName": "Night Marker Blue",
+        "canonical": "oklch(0.74 0.14 258)",
+        "tonalRamp": [
+          "oklch(0.150 0.14 258)",
+          "oklch(0.264 0.14 258)",
+          "oklch(0.379 0.14 258)",
+          "oklch(0.493 0.14 258)",
+          "oklch(0.607 0.14 258)",
+          "oklch(0.721 0.14 258)",
+          "oklch(0.836 0.14 258)",
+          "oklch(0.950 0.14 258)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name on the wall, once per page."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Large tabular numbers on proof cards."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section and board headings; role notes at 800."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "The one-line role statement and the CV index card label."
+      },
+      "body-lead": {
+        "displayName": "Body Lead",
+        "purpose": "Intros and section descriptions, held to about 36rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Proof text and running copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav links, link actions, captions on notes."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Dates, periods and counters only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "paper-shadow",
+        "value": "0 1px 1px oklch(0.2 0.04 262 / 0.08), 0 14px 22px -14px oklch(0.2 0.06 262 / 0.5)",
+        "purpose": "Every note, card, sticker and status note at rest."
+      },
+      {
+        "name": "paper-shadow-lifted",
+        "value": "0 2px 2px oklch(0.2 0.04 262 / 0.08), 0 26px 34px -18px oklch(0.2 0.06 262 / 0.55)",
+        "purpose": "Paper being handled: hover and the selected sticker, with a 4-6px lift."
+      }
+    ],
+    "motion": [
+      {
+        "name": "note-land",
+        "value": "0.7s cubic-bezier(0.16, 1, 0.3, 1) backwards; from translate 0 -10px, rotate tilt+5deg, scale 1.03",
+        "purpose": "Paper lands on the wall in layer order: notes from 150ms, stickers from 600ms (35ms stagger), proof cards from 900ms (120ms stagger)."
+      },
+      {
+        "name": "marker-draw",
+        "value": "1.1s cubic-bezier(0.65, 0, 0.35, 1) 0.35s both; stroke-dashoffset to 0",
+        "purpose": "The name underline and the note-to-stack arrow (delayed 1.1s) draw themselves once."
+      },
+      {
+        "name": "state-transition",
+        "value": "200-300ms",
+        "purpose": "Lift, outline and colour changes on paper and links."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none",
+        "purpose": "Under prefers-reduced-motion the finished wall shows immediately; the live dot stops pulsing."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "CV Button",
+      "kind": "button",
+      "refersTo": "button-cv",
+      "description": "The one primary control: opens the CV PDF in a new tab. The only filled button in marker blue.",
+      "html": "<a class=\"ds-btn-cv\" href=\"#\">View CV <span class=\"ds-btn-cv-pdf\">PDF</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>",
+      "css": ".ds-btn-cv { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 24px; border-radius: 8px; background: oklch(0.55 0.2 262); color: oklch(0.965 0.006 245); font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 150ms, transform 150ms; } .ds-btn-cv-pdf { font-weight: 400; opacity: 0.8; } .ds-btn-cv svg { transition: transform 150ms; } .ds-btn-cv:hover { background: oklch(0.27 0.06 262); transform: translateY(-2px); } .ds-btn-cv:hover svg { transform: translate(2px, -2px); } .ds-btn-cv:active { transform: translateY(0); } .ds-btn-cv:focus-visible { outline: 2px solid oklch(0.55 0.2 262); outline-offset: 3px; }"
+    },
+    {
+      "name": "CV Index Card",
+      "kind": "button",
+      "refersTo": "cv-index-card",
+      "description": "The CV action as a taped index card on the wall; used on the Home hero and the closing board.",
+      "html": "<a class=\"ds-cv-card\" href=\"#\"><span class=\"ds-cv-card-tape\"></span><span class=\"ds-cv-card-label\">View my CV</span><span class=\"ds-cv-card-pdf\">PDF</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>",
+      "css": ".ds-cv-card { position: relative; display: inline-flex; align-items: center; gap: 12px; padding: 20px 24px 16px; background: #ffffff; color: oklch(0.5 0.2 262); text-decoration: none; rotate: -2deg; box-shadow: 0 1px 1px oklch(0.2 0.04 262 / 0.08), 0 14px 22px -14px oklch(0.2 0.06 262 / 0.5); transition: rotate 200ms, translate 200ms, box-shadow 200ms; } .ds-cv-card-tape { position: absolute; top: -10px; left: 50%; width: 56px; height: 20px; translate: -50% 0; rotate: 3deg; background: oklch(0.85 0.1 168 / 0.8); } .ds-cv-card-label { font-family: 'Bricolage Grotesque', 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 20px; font-weight: 800; letter-spacing: -0.025em; } .ds-cv-card-pdf { font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 12px; font-weight: 600; color: oklch(0.27 0.06 262 / 0.6); } .ds-cv-card:hover { rotate: 0deg; translate: 0 -4px; box-shadow: 0 2px 2px oklch(0.2 0.04 262 / 0.08), 0 26px 34px -18px oklch(0.2 0.06 262 / 0.55); } .ds-cv-card:focus-visible { outline: 2px solid oklch(0.55 0.2 262); outline-offset: 3px; }"
+    },
+    {
+      "name": "Ink Link",
+      "kind": "custom",
+      "refersTo": "nav-link",
+      "description": "Ordinary link on the wall: marker ink with a soft underline that firms on hover. Never marker blue.",
+      "html": "<a class=\"ds-ink-link\" href=\"#\">See projects <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-ink-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: oklch(0.27 0.06 262); font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 14px; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; text-decoration-color: oklch(0.27 0.06 262 / 0.4); transition: text-decoration-color 150ms; } .ds-ink-link svg { transition: transform 150ms; } .ds-ink-link:hover { text-decoration-color: oklch(0.27 0.06 262); } .ds-ink-link:hover svg { transform: translateX(2px); } .ds-ink-link:focus-visible { outline: 2px solid oklch(0.55 0.2 262); outline-offset: 3px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link-active",
+      "description": "Header nav: faded-ink links; the current page in full ink with a marker-blue underline.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Projects</a><a href=\"#\">Experience</a><a href=\"#\">About</a><a href=\"#\">Contact</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 32px; padding: 20px 24px; background: oklch(0.965 0.006 245); border-bottom: 1px solid oklch(0.86 0.014 245); font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 14px; } .ds-nav a { color: oklch(0.47 0.035 258); text-decoration: none; text-underline-offset: 6px; transition: color 150ms; } .ds-nav a:hover { color: oklch(0.27 0.06 262); } .ds-nav a[aria-current=\"page\"] { color: oklch(0.27 0.06 262); text-decoration: underline; text-decoration-color: oklch(0.55 0.2 262); text-decoration-thickness: 2px; } .ds-nav a:focus-visible { outline: 2px solid oklch(0.55 0.2 262); outline-offset: 3px; }"
+    },
+    {
+      "name": "Sticky Note",
+      "kind": "card",
+      "refersTo": "sticky-note-build",
+      "description": "A role note: square paper in its layer colour (Build butter, Manage coral, Lead mint), tilted, with a soft contact shadow. Lit with a marker-blue outline when a matching sticker is selected.",
+      "html": "<div class=\"ds-notes\"><div class=\"ds-note ds-note-build\"><strong>Build</strong><span>As a developer</span></div><div class=\"ds-note ds-note-manage\"><strong>Manage</strong><span>As a project manager</span></div><div class=\"ds-note ds-note-lead ds-note-lit\"><strong>Lead</strong><span>As a student leader</span></div></div>",
+      "css": ".ds-notes { display: flex; gap: 20px; padding: 24px; background: oklch(0.995 0.002 245); } .ds-note { display: flex; flex-direction: column; gap: 8px; min-width: 150px; padding: 20px 24px; color: oklch(0.27 0.06 262); box-shadow: 0 1px 1px oklch(0.2 0.04 262 / 0.08), 0 14px 22px -14px oklch(0.2 0.06 262 / 0.5); outline: 3px solid transparent; outline-offset: 4px; transition: outline-color 300ms, scale 300ms, translate 200ms; } .ds-note strong { font-family: 'Bricolage Grotesque', 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 36px; font-weight: 800; line-height: 1; letter-spacing: -0.025em; } .ds-note span { font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 14px; font-weight: 500; } .ds-note-build { background: oklch(0.89 0.13 92); rotate: -1.5deg; } .ds-note-manage { background: oklch(0.8 0.12 32); rotate: 1deg; } .ds-note-lead { background: oklch(0.85 0.1 168); rotate: -0.75deg; } .ds-note:hover { translate: 0 -6px; } .ds-note-lit { outline-color: oklch(0.55 0.2 262); scale: 1.04; }"
+    },
+    {
+      "name": "Proof Index Card",
+      "kind": "card",
+      "refersTo": "index-card",
+      "description": "A dated proof card taped to the wall: figure, claim, dashed rule, source and mono date. Stays paper in dark mode.",
+      "html": "<div class=\"ds-proof\"><span class=\"ds-proof-tape\"></span><div class=\"ds-proof-figure\">2,185</div><p class=\"ds-proof-text\">students' insurance records coordinated with Cebuana Lhuillier Insurance.</p><div class=\"ds-proof-source\"><span>Chief Executive Secretary, MCC-SSC</span><span class=\"ds-proof-date\">2024 – 2026</span></div></div>",
+      "css": ".ds-proof { position: relative; max-width: 300px; padding: 28px 20px 20px; border-radius: 6px; background: #ffffff; color: oklch(0.27 0.06 262); rotate: -1.2deg; box-shadow: 0 1px 1px oklch(0.2 0.04 262 / 0.08), 0 14px 22px -14px oklch(0.2 0.06 262 / 0.5); font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; } .ds-proof-tape { position: absolute; top: -10px; left: 50%; width: 64px; height: 20px; translate: -50% 0; rotate: 2deg; background: oklch(0.89 0.13 92 / 0.7); } .ds-proof-figure { font-family: 'Bricolage Grotesque', 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 60px; font-weight: 800; line-height: 1; letter-spacing: -0.025em; font-variant-numeric: tabular-nums; } .ds-proof-text { margin: 16px 0 0; line-height: 1.625; } .ds-proof-source { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin-top: 16px; padding-top: 12px; border-top: 1px dashed oklch(0.27 0.06 262 / 0.25); font-size: 14px; color: oklch(0.27 0.06 262 / 0.75); } .ds-proof-date { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.06em; }"
+    },
+    {
+      "name": "Stack Sticker",
+      "kind": "chip",
+      "refersTo": "sticker",
+      "description": "A die-cut laptop sticker in the technology's brand colours (from data, not theme tokens). Pressing selects it and lights where it was used.",
+      "html": "<div class=\"ds-stickers\"><button class=\"ds-sticker\" style=\"--fill:#FF2D20;--ink:#FFFFFF;rotate:4deg\" aria-pressed=\"false\">Laravel</button><button class=\"ds-sticker ds-sticker-square\" style=\"--fill:#20232A;--ink:#61DAFB;rotate:-3deg\" aria-pressed=\"true\">React</button><button class=\"ds-sticker\" style=\"--fill:#777BB4;--ink:#FFFFFF;rotate:-6deg\" aria-pressed=\"false\">PHP</button></div>",
+      "css": ".ds-stickers { display: flex; gap: 6px; align-items: center; padding: 24px; background: oklch(0.995 0.002 245); } .ds-sticker { height: 48px; padding: 0 16px; border: 3px solid #ffffff; border-radius: 9999px; background: var(--fill); color: var(--ink); font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 14px; font-weight: 700; letter-spacing: -0.025em; box-shadow: 0 1px 1px oklch(0.2 0.04 262 / 0.08), 0 14px 22px -14px oklch(0.2 0.06 262 / 0.5); cursor: pointer; transition: translate 200ms, scale 200ms, box-shadow 200ms; } .ds-sticker-square { border-radius: 12px; } .ds-sticker:hover { translate: 0 -4px; box-shadow: 0 2px 2px oklch(0.2 0.04 262 / 0.08), 0 26px 34px -18px oklch(0.2 0.06 262 / 0.55); } .ds-sticker:active { scale: 0.95; } .ds-sticker[aria-pressed=\"true\"] { translate: 0 -6px; scale: 1.05; outline: 2px solid oklch(0.55 0.2 262); outline-offset: 4px; box-shadow: 0 2px 2px oklch(0.2 0.04 262 / 0.08), 0 26px 34px -18px oklch(0.2 0.06 262 / 0.55); } .ds-sticker:focus-visible { outline: 2px solid oklch(0.55 0.2 262); outline-offset: 3px; }"
+    },
+    {
+      "name": "Framed Board",
+      "kind": "card",
+      "refersTo": "board",
+      "description": "A whiteboard in its aluminium frame; hosts the hero wall, the projects list and the closing call to action.",
+      "html": "<section class=\"ds-board\"><h2>Have a role, a project or an idea worth building?</h2><p>Take my CV with you, or write to me directly.</p></section>",
+      "css": ".ds-board { max-width: 720px; padding: 56px; border: 10px solid oklch(0.84 0.012 245); border-radius: 22px; background: oklch(0.995 0.002 245); color: oklch(0.27 0.06 262); } .ds-board h2 { margin: 0; font-family: 'Bricolage Grotesque', 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 48px; font-weight: 700; line-height: 0.95; letter-spacing: -0.025em; } .ds-board p { margin: 24px 0 0; font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 18px; color: oklch(0.47 0.035 258); }"
+    },
+    {
+      "name": "Status Note",
+      "kind": "chip",
+      "refersTo": "status-note",
+      "description": "A project's stage on a small mint note; stages it has moved past stay visible struck through.",
+      "html": "<p class=\"ds-status\"><span class=\"ds-status-dot\"></span><s>Concept</s><span>In development</span></p>",
+      "css": ".ds-status { display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 6px 12px; border-radius: 6px; background: oklch(0.85 0.1 168); color: oklch(0.27 0.06 262); font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif; font-size: 12px; font-weight: 600; rotate: -1deg; box-shadow: 0 1px 1px oklch(0.2 0.04 262 / 0.08), 0 14px 22px -14px oklch(0.2 0.06 262 / 0.5); } .ds-status-dot { width: 6px; height: 6px; border-radius: 9999px; background: oklch(0.27 0.06 262); } .ds-status s { font-weight: 400; color: oklch(0.27 0.06 262 / 0.6); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sprint Wall",
+    "overview": "The portfolio is the planning wall a team builds a product on, with its owner presenting in front of it. A cool whiteboard ground sits inside aluminium-framed boards; everything written on it is navy marker ink. Work is pinned to the wall as physical paper: square sticky notes in three role colours, white index cards held by a strip of tape or a coloured map pin, and die-cut laptop stickers for the tech stack in their real brand colours. One marker blue is reserved for the things that matter: the CV, live and selected state, focus, and the few marker strokes drawn on the wall.\n\nDensity is that of a working wall, not a gallery: large bold display lettering, generous board padding, and paper set slightly askew so it reads as stuck on by hand. Tilts are small (under 8 degrees on stickers, under 3 on notes, about 1 on cards) and every piece of paper carries a soft contact shadow, never a hard offset one. Dark mode is the same wall at night: the wall and boards go deep navy, the ink turns to chalk, and the paper stays paper.\n\nThe world rejects the dark terminal developer portfolio and the logo-grid-plus-cards template. The stack is shown as stickers someone actually stuck on, not as a grid of icons, and skills are never quantified.",
+    "keyCharacteristics": [
+      "Cool whiteboard wall, framed boards with a 10px aluminium border and 22px corners.",
+      "Navy marker ink for all text on the wall; chalk in dark mode.",
+      "Paper (notes, index cards, stickers) keeps its own fixed ink and stays light in both themes.",
+      "Butter, coral and mint notes map one-to-one to Build, Manage and Lead.",
+      "One marker blue, used sparingly and only for the CV, live/selected state, focus and drawn strokes.",
+      "Motion authored once: notes land in layer order, marker strokes draw themselves."
+    ],
+    "rules": [
+      {
+        "name": "The One Marker Rule",
+        "body": "Marker blue belongs to the CV action, live and selected state, focus, and the wall's drawn marker strokes. Ordinary links are marker ink with a 2px underline at 40% opacity that firms to full ink on hover. If a control is not the CV and is not showing state, it is not blue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper Stays Paper Rule",
+        "body": "Notes, index cards, proof cards, the status note and stickers keep their light fill and note-ink text in dark mode. Only the wall, boards, frame and wall text change theme.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Colour Per Layer Rule",
+        "body": "Build is butter, Manage is coral, Lead is mint, everywhere a role appears: its note, its proof card pins (a shade deeper), and its lit state. Never mix a role's colour onto another role's content.",
+        "section": "colors"
+      },
+      {
+        "name": "The Bold Lettering Rule",
+        "body": "Every display heading on portfolio pages is set bold (700) or heavier with negative tracking; the `.portfolio-theme .font-serif` rule maps the legacy serif slot onto Bricolage Grotesque at 700 and -0.025em. Light display weights do not exist on the wall.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono Is For Time Rule",
+        "body": "JetBrains Mono appears only for dates, periods and counters, never for headings, labels or decoration.",
+        "section": "typography"
+      },
+      {
+        "name": "The Only Paper Lifts Rule",
+        "body": "Shadows belong to paper. Boards, the header and wall content get depth from the frame and hairlines, never from shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep marker blue to the CV action, live and selected state, focus, and the wall's drawn marker strokes.",
+      "**Do** give ordinary links marker ink with a 2px underline at 40% opacity that firms on hover.",
+      "**Do** keep paper (notes, index cards, proof cards, stickers, the status note) light with note ink in both themes.",
+      "**Do** colour every appearance of a role by its layer: Build butter, Manage coral, Lead mint.",
+      "**Do** set display headings in Bricolage Grotesque at 700 or heavier with negative tracking.",
+      "**Do** give every paper element a small fixed tilt and the paper shadow; use the lifted shadow only while it is being handled or selected.",
+      "**Do** put boards inside the 10px aluminium frame with 22px corners.",
+      "**Do** show the finished wall under reduced motion."
+    ],
+    "donts": [
+      "**Don't** quantify skills: no percentages, bars, stars or ratings on the stack.",
+      "**Don't** use marker blue for ordinary links, hover tints, decorative icons or fills.",
+      "**Don't** switch paper to a dark fill or light ink in dark mode.",
+      "**Don't** mix role colours or introduce a fourth note colour for a role.",
+      "**Don't** use hard offset shadows or glows; paper casts a soft contact shadow only.",
+      "**Don't** shadow boards, the header or wall text.",
+      "**Don't** use JetBrains Mono for anything but dates, periods and counters.",
+      "**Don't** add motion beyond the landing notes and the drawn marker strokes."
+    ]
+  }
+}

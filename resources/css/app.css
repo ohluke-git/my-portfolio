@@ -12,6 +12,23 @@
         'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
         'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
         'Noto Color Emoji';
+    --font-serif: 'Instrument Serif', ui-serif, Georgia, Cambria, serif;
+    --font-mono:
+        'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas,
+        monospace;
+    --font-grotesk: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif;
+    --font-display:
+        'Bricolage Grotesque', 'Schibsted Grotesk', ui-sans-serif, system-ui,
+        sans-serif;
+
+    --color-note-build: var(--note-build);
+    --color-note-manage: var(--note-manage);
+    --color-note-lead: var(--note-lead);
+    --color-note-ink: var(--note-ink);
+    --color-note-link: var(--note-link);
+    --color-wall-frame: var(--wall-frame);
+
+    --color-signal: var(--signal);
 
     --radius-lg: var(--radius);
     --radius-md: calc(var(--radius) - 2px);
@@ -130,6 +147,167 @@
     --sidebar-accent-foreground: oklch(0.985 0 0);
     --sidebar-border: oklch(0.269 0 0);
     --sidebar-ring: oklch(0.439 0 0);
+}
+
+/*
+ * Portfolio theme: the sprint wall. A cool whiteboard wall, navy marker ink, sticky notes
+ * in three role colours (build, manage, lead) and one marker blue reserved for the CV
+ * action, live state and focus. Dark mode is the same wall at night.
+ * Applies only while a portfolio page (PortfolioLayout) is on screen, so the dashboard
+ * and settings pages keep the default theme. Using :has() on the root also covers
+ * portalled UI such as the mobile menu sheet.
+ */
+:root {
+    --signal: oklch(0.55 0.2 262);
+    --note-build: oklch(0.89 0.13 92);
+    --note-manage: oklch(0.8 0.12 32);
+    --note-lead: oklch(0.85 0.1 168);
+    --note-ink: oklch(0.27 0.06 262);
+    /* Marker blue for links written on paper (notes, cards), fixed in both themes. */
+    --note-link: oklch(0.5 0.2 262);
+}
+
+:root:has(.portfolio-theme) {
+    --font-sans: var(--font-grotesk);
+    --font-serif: var(--font-display);
+    --background: oklch(0.965 0.006 245);
+    --foreground: oklch(0.27 0.06 262);
+    --card: oklch(0.995 0.002 245);
+    --card-foreground: oklch(0.27 0.06 262);
+    --popover: oklch(0.995 0.002 245);
+    --popover-foreground: oklch(0.27 0.06 262);
+    --primary: oklch(0.27 0.06 262);
+    --primary-foreground: oklch(0.985 0.003 245);
+    --secondary: oklch(0.935 0.01 245);
+    --secondary-foreground: oklch(0.27 0.06 262);
+    --muted: oklch(0.935 0.01 245);
+    --muted-foreground: oklch(0.47 0.035 258);
+    --accent: oklch(0.925 0.012 245);
+    --accent-foreground: oklch(0.27 0.06 262);
+    --border: oklch(0.86 0.014 245);
+    --input: oklch(0.84 0.014 245);
+    --ring: oklch(0.55 0.2 262);
+    --signal: oklch(0.55 0.2 262);
+    --wall-frame: oklch(0.84 0.012 245);
+}
+
+:root.dark:has(.portfolio-theme) {
+    --background: oklch(0.2 0.025 262);
+    --foreground: oklch(0.95 0.01 250);
+    --card: oklch(0.24 0.028 262);
+    --card-foreground: oklch(0.95 0.01 250);
+    --popover: oklch(0.24 0.028 262);
+    --popover-foreground: oklch(0.95 0.01 250);
+    --primary: oklch(0.95 0.01 250);
+    --primary-foreground: oklch(0.2 0.025 262);
+    --secondary: oklch(0.27 0.03 262);
+    --secondary-foreground: oklch(0.95 0.01 250);
+    --muted: oklch(0.26 0.028 262);
+    --muted-foreground: oklch(0.76 0.025 255);
+    --accent: oklch(0.28 0.03 262);
+    --accent-foreground: oklch(0.95 0.01 250);
+    --border: oklch(0.35 0.03 262);
+    --input: oklch(0.38 0.03 262);
+    --ring: oklch(0.74 0.14 258);
+    --signal: oklch(0.74 0.14 258);
+    --wall-frame: oklch(0.34 0.03 262);
+}
+
+/* The one-page site: the navigation bar glides between sections. */
+@media (prefers-reduced-motion: no-preference) {
+    :root:has(.portfolio-theme) {
+        scroll-behavior: smooth;
+    }
+}
+
+/* The wall's lettering voice: every display heading on portfolio pages is set bold. */
+.portfolio-theme .font-serif {
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+:root:has(.portfolio-theme) ::selection {
+    background-color: var(--note-build);
+    color: var(--note-ink);
+}
+
+/* Sticky notes and index cards: paper on the wall, with a soft, offset contact shadow. */
+@utility paper-shadow {
+    box-shadow:
+        0 1px 1px oklch(0.2 0.04 262 / 0.08),
+        0 14px 22px -14px oklch(0.2 0.06 262 / 0.5);
+}
+
+@utility paper-shadow-lifted {
+    box-shadow:
+        0 2px 2px oklch(0.2 0.04 262 / 0.08),
+        0 26px 34px -18px oklch(0.2 0.06 262 / 0.55);
+}
+
+/*
+ * Wall motion, authored once. Notes start visible, slightly lifted and turned, and
+ * settle onto the wall; the marker underline draws itself. Reduced motion shows the
+ * finished wall.
+ */
+@keyframes note-land {
+    from {
+        translate: 0 -10px;
+        rotate: calc(var(--tilt, 0deg) + 5deg);
+        scale: 1.03;
+    }
+    to {
+        translate: 0 0;
+        rotate: var(--tilt, 0deg);
+        scale: 1;
+    }
+}
+
+@keyframes marker-draw {
+    from {
+        stroke-dashoffset: var(--path-length, 1000);
+    }
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+/* Fill backwards only, so once landed the element's own rotate and hover translate apply. */
+@utility animate-note-land {
+    rotate: var(--tilt, 0deg);
+    animation: note-land 0.7s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+@utility animate-marker-draw {
+    stroke-dasharray: var(--path-length, 1000);
+    animation: marker-draw 1.1s cubic-bezier(0.65, 0, 0.35, 1) 0.35s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-note-land,
+    .animate-marker-draw {
+        animation: none;
+    }
+}
+
+/* Monospaced, tabular metadata: dates, periods and counters only. */
+@utility meta {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    line-height: 1rem;
+    letter-spacing: 0.06em;
+    font-variant-numeric: tabular-nums;
+    color: var(--muted-foreground);
+}
+
+/* Browser surfaces on portfolio pages: focus, caret, scrollbar. */
+:root:has(.portfolio-theme) {
+    scrollbar-color: var(--border) var(--background);
+    caret-color: var(--signal);
+}
+
+:root:has(.portfolio-theme) :focus-visible {
+    outline: 2px solid var(--signal);
+    outline-offset: 3px;
 }
 
 @layer base {

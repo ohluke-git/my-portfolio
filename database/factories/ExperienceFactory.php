@@ -38,4 +38,24 @@ class ExperienceFactory extends Factory
             'type' => 'education',
         ]);
     }
+
+    /**
+     * Make the entry a leadership entry.
+     */
+    public function leadership(): static
+    {
+        return $this->state(fn (array $attributes) => [
+            'type' => 'leadership',
+        ]);
+    }
+
+    /**
+     * Make the entry a training or seminar entry.
+     */
+    public function training(): static
+    {
+        return $this->state(fn (array $attributes) => [
+            'type' => 'training',
+        ]);
+    }
 }

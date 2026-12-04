@@ -1,18 +1,16 @@
-import type { InertiaLinkProps } from '@inertiajs/react';
-import { about, contact, experience, home } from '@/routes';
-import projects from '@/routes/projects';
-
 export type PortfolioNavItem = {
     title: string;
-    href: NonNullable<InertiaLinkProps['href']>;
-    /** Also highlight this item on child pages, e.g. /projects/my-project. */
-    matchChildren?: boolean;
+    /** The id of the section on the one-page home, e.g. "projects" for /#projects. */
+    section: string;
 };
 
+/**
+ * Main navigation: each item jumps to a section of the one-page home. The name in the
+ * header returns to the top.
+ */
 export const portfolioNavItems: PortfolioNavItem[] = [
-    { title: 'Home', href: home() },
-    { title: 'About', href: about() },
-    { title: 'Projects', href: projects.index(), matchChildren: true },
-    { title: 'Experience', href: experience() },
-    { title: 'Contact', href: contact() },
+    { title: 'Projects', section: 'projects' },
+    { title: 'Experience', section: 'experience' },
+    { title: 'About', section: 'about' },
+    { title: 'Contact', section: 'contact' },
 ];

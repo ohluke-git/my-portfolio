@@ -51,13 +51,15 @@ class Experience extends Model
     }
 
     /**
-     * Get a readable date range, e.g. "Jan 2023 – Present".
+     * Get a readable date range, e.g. "Jan 2023 – Present", or a single
+     * month such as "May 2026" when the entry starts and ends in the same month.
      */
     public function getPeriodAttribute(): string
     {
+        $start = $this->started_at->format('M Y');
         $end = $this->ended_at?->format('M Y') ?? 'Present';
 
-        return $this->started_at->format('M Y').' – '.$end;
+        return $start === $end ? $start : $start.' – '.$end;
     }
 
     /**
